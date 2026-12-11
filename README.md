@@ -26,7 +26,25 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
+#include <stdio.h>
+
+int main() {
+    int dec = 100, oct = 0144, hex = 0x64;
+    float f = 3.14f;
+    double sci = 1.5e3;
+    char ch = 'A';
+    char *str = "Hello, C!";
+
+    printf("Integer : %d %d %d\n", dec, oct, hex);
+    printf("Float   : %.2f %.1f\n", f, sci);
+    printf("Char    : %c\n", ch);
+    printf("String  : %s\n", str);
+
+    return 0;
+}
 # Output:
+<img width="1423" height="447" alt="image" src="https://github.com/user-attachments/assets/bec716d0-4b7c-4f03-aecd-d0540a9d8922" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
